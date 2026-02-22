@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Главная</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #f8fafc; color: #1e293b; padding: 2rem 1rem; max-width: 600px; margin: 0 auto; text-align: center; }
+    h1 { margin-bottom: 1.5rem; color: #0f172a; }
+    p { margin-bottom: 2rem; color: #475569; }
+    .modes { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 1rem; }
+    .modes a {
+      display: block;
+      padding: 1rem;
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      color: #1d4ed8;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.2s;
+    }
+    .modes a:hover {
+      background: #eff6ff;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+    }
+  </style>
+</head>
+<body>
+  <h1>Приветствую на этом сайте!</h1>
+  <p>Выберите любой режим:</p>
+  <div class="modes">
+    <a href="/joke">Шутка</a>
+    <a href="/citat">Цитата</a>
+    <a href="/password">Пароль</a>
+    <a href="/movies">Кино</a>
+    <a href="/randomlist">Случайный вариант</a>
+    <a href="/magic">ПрЕдСкАзАтЕлЬ</a>
+    <a href="/cubes">кости</a>
+    <a href="/coin">орел или решка</a>
+
+  </div>
+</body>
+</html>

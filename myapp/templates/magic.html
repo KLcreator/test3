@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Случайный вариант</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #f8fafc; color: #1e293b; padding: 2rem 1rem; max-width: 600px; margin: 0 auto; }
+    h1 { text-align: center; margin-bottom: 1.5rem; color: #0f172a; }
+    form { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+    input[type="text"] { flex: 1; min-width: 200px; padding: 0.75rem; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 1rem; }
+    button { padding: 0.75rem 1.25rem; background: #3b82f6; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; }
+    button:hover { background: #2563eb; }
+    .result { display: block; text-align: center; margin-top: 1rem; padding: 0.75rem; background: #dbeafe; border-radius: 8px; font-size: 1.2rem; word-break: break-word; }
+    .back { display: block; text-align: center; margin-top: 1.5rem; color: #3b82f6; text-decoration: none; }
+    .back:hover { text-decoration: underline; }
+    @media (max-width: 600px) {
+      form { flex-direction: column; }
+      button { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <h1>ШаР пРеДсКаЗаТеЛь</h1>
+  <form method="post">
+    {% csrf_token %}
+    <input type="text" name="item" placeholder="Введите что то" required>
+    <button type="submit">УзНаТь СуДьБу</button>
+  </form>
+  {% if result %}
+    <span class="result">{{ result }}</span>
+  {% endif %}
+  <a href="/" class="back">← Вернуться на главную</a>
+</body>
+</html>
